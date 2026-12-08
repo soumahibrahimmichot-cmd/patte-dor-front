@@ -1,0 +1,61 @@
+# Patte d'Or
+
+> Chiens, services canins et boutique en Côte d’Ivoire
+
+Les produits se commandent sur le site ; le règlement se convient ensuite avec l’entreprise (pas de paiement en ligne). Les chiens se réservent en contactant l’entreprise. Les prix sont en francs CFA (XOF).
+
+## Pages
+
+- [Accueil](http://localhost:8000)
+- [Nos chiens](http://localhost:8000/nos-chiens)
+- [Boutique](http://localhost:8000/boutique)
+- [Nos services](http://localhost:8000/services)
+- [À propos](http://localhost:8000/a-propos)
+- [Contact et devis](http://localhost:8000/contact)
+- [Questions fréquentes](http://localhost:8000/faq)
+- [Galerie](http://localhost:8000/galerie)
+- [Mentions légales](http://localhost:8000/mentions-legales)
+- [Politique de confidentialité](http://localhost:8000/politique-de-confidentialite)
+- [Conditions générales de vente](http://localhost:8000/conditions-de-vente)
+- [Livraison et retours](http://localhost:8000/livraison-et-retours)
+- [Gérer les cookies](http://localhost:8000/gerer-les-cookies)
+
+## Services
+
+- [Dressage et éducation canine](http://localhost:8000/services/dressage-education-canine): Obéissance de base, marche en laisse, rappel et comportements gênants : un travail progressif, avec vous.
+- [Toilettage](http://localhost:8000/services/toilettage): Bain, séchage, brossage, coupe et soins courants, adaptés au poil et au caractère de votre animal.
+- [Import-export d’animaux domestiques](http://localhost:8000/services/import-export-animaux-domestiques): Faire venir un animal en Côte d’Ivoire ou l’envoyer à l’étranger : les étapes et les documents à préparer.
+- [Location de chiens de garde et de sécurité](http://localhost:8000/services/location-chiens-garde-securite): Des chiens pour la garde et la sécurité des biens et des personnes, selon le lieu et la durée.
+
+## Chiens disponibles
+
+- [Max, Berger allemand](http://localhost:8000/nos-chiens/max-berger-allemand): 250 000 FCFA
+- [Luna, Border collie](http://localhost:8000/nos-chiens/luna-border-collie): 200 000 FCFA
+- [Sultan, Rottweiler](http://localhost:8000/nos-chiens/sultan-rottweiler): 300 000 FCFA
+- [Choco, Labrador retriever](http://localhost:8000/nos-chiens/choco-labrador-retriever): 180 000 FCFA
+- [Bella, Labrador retriever](http://localhost:8000/nos-chiens/bella-labrador-retriever): 200 000 FCFA
+- [Nala, Golden retriever](http://localhost:8000/nos-chiens/nala-golden-retriever): 280 000 FCFA
+- [Ice, Husky sibérien](http://localhost:8000/nos-chiens/ice-husky-siberien): Nous contacter
+- [Oscar, Beagle](http://localhost:8000/nos-chiens/oscar-beagle): 220 000 FCFA
+
+## Catégories de la boutique
+
+- [Alimentation](http://localhost:8000/boutique/alimentation): Croquettes, friandises et gamelles.
+- [Colliers, laisses et harnais](http://localhost:8000/boutique/colliers-laisses-et-harnais): Pour des promenades sûres et confortables.
+- [Jouets](http://localhost:8000/boutique/jouets): De quoi se dépenser et s’occuper.
+- [Couchages](http://localhost:8000/boutique/couchages): Paniers et coussins pour bien dormir.
+- [Hygiène et soins](http://localhost:8000/boutique/hygiene-et-soins): Brosses et produits de toilette.
+- [Transport](http://localhost:8000/boutique/transport): Pour voyager en sécurité.
+
+## Données
+
+- [Catalogue (JSON)](http://localhost:8000/catalogue.json): chiens disponibles et produits avec leurs prix
+- [Plan du site](http://localhost:8000/sitemap.xml)
+
+## Contact
+
+- Téléphone : +225 00 00 00 12 34
+- WhatsApp : https://wa.me/2250000001234
+- E-mail : contact@patte-dor.example
+- Adresse : Cocody, allée des Palmiers, lot 24, Abidjan
+- Horaires : Lundi au samedi, de 8 h à 18 h

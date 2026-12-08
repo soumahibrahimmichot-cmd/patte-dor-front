@@ -1,0 +1,1 @@
+import{F as e}from"./app-2HfEcvZI.js";function t(e){try{return JSON.parse(sessionStorage.getItem(e))??{}}catch{return{}}}function n(t,n,r){let i=e=>{try{e?sessionStorage.setItem(t,JSON.stringify(e)):sessionStorage.removeItem(t)}catch{}},a=e(()=>Object.fromEntries(r.map(e=>[e,n[e]])),e=>i(e));return()=>{a(),i(null)}}export{n,t};

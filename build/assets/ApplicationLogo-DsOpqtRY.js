@@ -1,0 +1,1 @@
+import{k as e,y as t}from"./app-2HfEcvZI.js";import{t as n}from"./_plugin-vue_export-helper-BDNMzG2s.js";var r={},i=[`src`];function a(n,r){return e(),t(`img`,{src:n.$page.props.adminLogo??`/patte-dor-front/images/logo-symbole.svg`,alt:``,class:`object-contain`},null,8,i)}var o=n(r,[[`render`,a]]);export{o as t};

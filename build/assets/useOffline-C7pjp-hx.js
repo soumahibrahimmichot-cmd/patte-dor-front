@@ -1,0 +1,1 @@
+import{B as e,D as t,E as n,G as r}from"./app-2HfEcvZI.js";function i(){let i=e(!1),a=[];return t(()=>{a=[r.on(`networkError`,e=>{e.preventDefault(),i.value=!0}),r.on(`start`,()=>i.value=!1)]}),n(()=>a.forEach(e=>e())),i}export{i as t};
